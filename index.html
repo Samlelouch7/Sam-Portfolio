@@ -60,31 +60,90 @@
           <div class="hero-main">
             <h1>Sam Parmar — <em>Portfolio</em></h1>
             <p class="hero-sub">
-              2D Animation • 3D Motion & Modeling • Woodwork • Pencil & Digital Artwork • YouTube Videos
+              Live Wallpapers • 4K Desktop • Phone Lockscreen • 2D/3D Animation • Fine Art
             </p>
           </div>
         </div>
 
-        <!-- Interactive 3D Section Stack Deck (Click any card to expand that section) -->
+                <!-- Interactive 3D Section Stack Deck (Click any card to expand that section) -->
         <div class="hero-stack-container" id="heroStackContainer" aria-label="Interactive Section Portfolio Stack">
           <div class="stack-prompt">
             <span class="stack-sparkle">✦</span>
-            <span class="stack-prompt-text">Interactive Section Deck — Tap any card to expand</span>
+            <span class="stack-prompt-text">Interactive Showcase Deck — Tap any card to expand</span>
           </div>
 
           <div class="stack-deck" id="stackDeck" role="region" aria-label="Featured Section Cards Stack">
-            <!-- 1. 2D Animation -->
-            <div class="stack-card" role="button" tabindex="0" data-section="2d-animation" aria-label="Expand 2D Animation section">
+            <!-- 1. Live Wallpapers -->
+            <div class="stack-card" role="button" tabindex="0" data-section="live-wallpapers" aria-label="Expand Live Wallpapers section">
               <div class="stack-card-inner">
-                <video src="assets/media/bow and arrow final.mp4" autoplay loop muted playsinline preload="auto" class="stack-media"></video>
+                <video src="assets/wallpapers/live_golden_gate.mp4" autoplay loop muted playsinline preload="auto" class="stack-media"></video>
                 <div class="stack-card-glass">
-                  <div class="stack-pill"><span class="stack-pill-dot"></span>2D Animation</div>
+                  <div class="stack-pill"><span class="stack-pill-dot"></span>Live Motion</div>
                   <div class="stack-card-meta">
-                    <h3 class="stack-card-title">2D Animation</h3>
-                    <span class="stack-card-action">5 Works • Expand <span class="arrow">↓</span></span>
+                    <h3 class="stack-card-title">Live Wallpapers</h3>
+                    <span class="stack-card-action">5 Dynamic Loops • Expand <span class="arrow">↓</span></span>
                   </div>
                 </div>
               </div>
+            </div>
+
+            <!-- 2. Regular Desktop Wallpapers -->
+            <div class="stack-card" role="button" tabindex="0" data-section="regular-wallpapers" aria-label="Expand Regular Desktop Wallpapers section">
+              <div class="stack-card-inner">
+                <img src="assets/wallpapers/regular_sonoma_desktop.jpg" alt="macOS Sonoma Desktop Wallpaper" loading="eager" class="stack-media" />
+                <div class="stack-card-glass">
+                  <div class="stack-pill"><span class="stack-pill-dot"></span>Desktop 6K</div>
+                  <div class="stack-card-meta">
+                    <h3 class="stack-card-title">Regular Wallpapers</h3>
+                    <span class="stack-card-action">8 Ultra-HD Works • Expand <span class="arrow">↓</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Phone Wallpapers (Centerpiece) -->
+            <div class="stack-card center-card" role="button" tabindex="0" data-section="phone-wallpapers" aria-label="Expand Phone Wallpapers section">
+              <div class="stack-card-inner">
+                <img src="assets/wallpapers/phone_sonoma_dark.jpg" alt="Sonoma Midnight Phone Wallpaper" loading="eager" class="stack-media" />
+                <div class="stack-card-glass">
+                  <div class="stack-pill"><span class="stack-pill-dot"></span>Phone 9:16</div>
+                  <div class="stack-card-meta">
+                    <h3 class="stack-card-title">Phone Wallpapers</h3>
+                    <span class="stack-card-action">6 Mobile Screens • Expand <span class="arrow">↓</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Dynamic Dark Live -->
+            <div class="stack-card" role="button" tabindex="0" data-section="live-wallpapers" aria-label="Expand macOS Sonoma Live Motion section">
+              <div class="stack-card-inner">
+                <video src="assets/wallpapers/live_sonoma_dark.mp4" autoplay loop muted playsinline preload="auto" class="stack-media"></video>
+                <div class="stack-card-glass">
+                  <div class="stack-pill"><span class="stack-pill-dot"></span>Dynamic Dark</div>
+                  <div class="stack-card-meta">
+                    <h3 class="stack-card-title">Sonoma Live</h3>
+                    <span class="stack-card-action">4K Video Loop • Expand <span class="arrow">↓</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Original Creative Portfolio -->
+            <div class="stack-card" role="button" tabindex="0" data-section="original-art" aria-label="Expand Original Creative Portfolio section">
+              <div class="stack-card-inner">
+                <img src="assets/media/Self Centered.jpeg" alt="Original Artwork by Sam Parmar" loading="lazy" class="stack-media" />
+                <div class="stack-card-glass">
+                  <div class="stack-pill"><span class="stack-pill-dot"></span>Original Art</div>
+                  <div class="stack-card-meta">
+                    <h3 class="stack-card-title">Creative Art & 3D</h3>
+                    <span class="stack-card-action">70 Works • Expand <span class="arrow">↓</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
             </div>
 
             <!-- 2. 3D Motion & Modeling -->
@@ -151,25 +210,22 @@
     <div class="sticky-tab-nav-wrapper" id="stickyTabNav">
       <div class="container">
         <div class="tab-filter-bar">
-          <div class="tab-buttons" role="tablist" aria-label="Portfolio Section Tabs">
+                    <div class="tab-buttons" role="tablist" aria-label="Portfolio Section Tabs">
             <div class="tab-active-pill" id="tabActivePill" aria-hidden="true"></div>
             <button class="tab-btn active" data-tab="all" role="tab" aria-selected="true">
-              All Sections <span class="tab-count">(70)</span>
+              All <span class="tab-count">(89)</span>
             </button>
-            <button class="tab-btn" data-tab="2d-animation" role="tab" aria-selected="false">
-              2D Animation <span class="tab-count">(5)</span>
+            <button class="tab-btn" data-tab="live-wallpapers" role="tab" aria-selected="false">
+              Live Wallpapers <span class="tab-count">(5)</span>
             </button>
-            <button class="tab-btn" data-tab="3d" role="tab" aria-selected="false">
-              3D <span class="tab-count">(11)</span>
+            <button class="tab-btn" data-tab="regular-wallpapers" role="tab" aria-selected="false">
+              Regular <span class="tab-count">(8)</span>
             </button>
-            <button class="tab-btn" data-tab="wood" role="tab" aria-selected="false">
-              Wood <span class="tab-count">(3)</span>
+            <button class="tab-btn" data-tab="phone-wallpapers" role="tab" aria-selected="false">
+              Phone Wallpaper <span class="tab-count">(6)</span>
             </button>
-            <button class="tab-btn" data-tab="pencil-digital" role="tab" aria-selected="false">
-              Pencil and Digital <span class="tab-count">(31)</span>
-            </button>
-            <button class="tab-btn" data-tab="youtube" role="tab" aria-selected="false">
-              YouTube <span class="tab-count">(20)</span>
+            <button class="tab-btn" data-tab="original-art" role="tab" aria-selected="false">
+              Original Art & 3D <span class="tab-count">(70)</span>
             </button>
             <a href="#connect" class="tab-btn-link">Socials ↓</a>
           </div>
@@ -179,6 +235,516 @@
 
     <!-- Sections Pre-rendered Directly in HTML for 100% Instant Reliability -->
     <div id="sectionsContainer" class="container">
+        <!-- Section 1: Live Wallpapers (macOS Dynamic Motion) -->
+        <section class="portfolio-section" id="live-wallpapers" data-section-id="live-wallpapers">
+          <div class="section-header-block">
+            <div class="section-tag-line">Dynamic Motion Loops</div>
+            <h2 class="section-title">
+              Live Wallpapers
+              <span class="section-count">(5)</span>
+            </h2>
+            <p class="section-desc">Fluid, cinematic 4K motion loops inspired by macOS Aerial and Sonoma dynamic screensavers. Hover to preview live motion.</p>
+          </div>
+          <div class="media-grid wallpapers-grid live-wallpapers-grid">
+    <div class="media-card wallpaper-card live-card" role="button" tabindex="0" data-index="0" aria-label="View Golden Gate Sunset Aerial">
+      <div class="media-thumb-wrap">
+        <img src="assets/wallpapers/regular_golden_gate.jpg" alt="Golden Gate Sunset Aerial" loading="lazy" class="card-thumb" />
+        <video src="assets/wallpapers/live_golden_gate.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
+        <div class="card-type-pill live-pill">
+          <span class="live-pulse-dot"></span>
+          <span>4K Dynamic Live</span>
+        </div>
+        <div class="card-play-hint">
+          <div class="play-bubble">
+            <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K 60fps</span>
+          <span class="wallpaper-dim">4096×2160</span>
+        </div>
+        <h3 class="card-title">Golden Gate Sunset Aerial</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">4096×2160 • 60fps Dynamic Motion</span>
+          <a href="assets/wallpapers/live_golden_gate.mp4" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card live-card" role="button" tabindex="0" data-index="1" aria-label="View macOS Sonoma Graphic (Dark)">
+      <div class="media-thumb-wrap">
+        <img src="assets/wallpapers/regular_sonoma_graphic_dark.jpg" alt="macOS Sonoma Graphic (Dark)" loading="lazy" class="card-thumb" />
+        <video src="assets/wallpapers/live_sonoma_dark.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
+        <div class="card-type-pill live-pill">
+          <span class="live-pulse-dot"></span>
+          <span>4K Dynamic Live</span>
+        </div>
+        <div class="card-play-hint">
+          <div class="play-bubble">
+            <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Dynamic</span>
+          <span class="wallpaper-dim">3840×2160</span>
+        </div>
+        <h3 class="card-title">macOS Sonoma Graphic (Dark)</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×2160 • OLED Dark Loop</span>
+          <a href="assets/wallpapers/live_sonoma_dark.mp4" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card live-card" role="button" tabindex="0" data-index="2" aria-label="View macOS Sonoma Graphic (Light)">
+      <div class="media-thumb-wrap">
+        <img src="assets/wallpapers/regular_sonoma_graphic_light.jpg" alt="macOS Sonoma Graphic (Light)" loading="lazy" class="card-thumb" />
+        <video src="assets/wallpapers/live_sonoma_light.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
+        <div class="card-type-pill live-pill">
+          <span class="live-pulse-dot"></span>
+          <span>4K Dynamic Live</span>
+        </div>
+        <div class="card-play-hint">
+          <div class="play-bubble">
+            <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Dynamic</span>
+          <span class="wallpaper-dim">3840×2160</span>
+        </div>
+        <h3 class="card-title">macOS Sonoma Graphic (Light)</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×2160 • Daylight Motion</span>
+          <a href="assets/wallpapers/live_sonoma_light.mp4" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card live-card" role="button" tabindex="0" data-index="3" aria-label="View Sonoma Nightfall Mobile Live">
+      <div class="media-thumb-wrap">
+        <img src="assets/wallpapers/phone_sonoma_dark.jpg" alt="Sonoma Nightfall Mobile Live" loading="lazy" class="card-thumb" />
+        <video src="assets/wallpapers/phone_sonoma_dark.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
+        <div class="card-type-pill live-pill">
+          <span class="live-pulse-dot"></span>
+          <span>Vertical Live Loop</span>
+        </div>
+        <div class="card-play-hint">
+          <div class="play-bubble">
+            <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">Phone Live</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Sonoma Nightfall Mobile Live</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • Phone Live Lockscreen</span>
+          <a href="assets/wallpapers/phone_sonoma_dark.mp4" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card live-card" role="button" tabindex="0" data-index="4" aria-label="View Sonoma Sunrise Mobile Live">
+      <div class="media-thumb-wrap">
+        <img src="assets/wallpapers/phone_sonoma_light.jpg" alt="Sonoma Sunrise Mobile Live" loading="lazy" class="card-thumb" />
+        <video src="assets/wallpapers/phone_sonoma_light.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
+        <div class="card-type-pill live-pill">
+          <span class="live-pulse-dot"></span>
+          <span>Vertical Live Loop</span>
+        </div>
+        <div class="card-play-hint">
+          <div class="play-bubble">
+            <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">Phone Live</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Sonoma Sunrise Mobile Live</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • Phone Live Lockscreen</span>
+          <a href="assets/wallpapers/phone_sonoma_light.mp4" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Regular Desktop Wallpapers -->
+        <section class="portfolio-section" id="regular-wallpapers" data-section-id="regular-wallpapers">
+          <div class="section-header-block">
+            <div class="section-tag-line">Desktop Widescreen</div>
+            <h2 class="section-title">
+              Regular Wallpapers
+              <span class="section-count">(8)</span>
+            </h2>
+            <p class="section-desc">Ultra-HD 6K and 4K wallpapers crafted for Apple Retina displays and modern widescreen desktop monitors.</p>
+          </div>
+          <div class="media-grid wallpapers-grid regular-wallpapers-grid">
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="5" aria-label="View macOS Sonoma Horizon">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_sonoma_desktop.jpg" alt="macOS Sonoma Horizon" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>6K Ultra HD</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">6K Ultra HD</span>
+          <span class="wallpaper-dim">3840×3840</span>
+        </div>
+        <h3 class="card-title">macOS Sonoma Horizon</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×3840 • Official Landscape</span>
+          <a href="assets/wallpapers/regular_sonoma_desktop.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="6" aria-label="View Golden Gate Panoramic Sunset">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_golden_gate.jpg" alt="Golden Gate Panoramic Sunset" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Cinema</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Cinema</span>
+          <span class="wallpaper-dim">3840×2160</span>
+        </div>
+        <h3 class="card-title">Golden Gate Panoramic Sunset</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×2160 • Aerial Pacific Coast</span>
+          <a href="assets/wallpapers/regular_golden_gate.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="7" aria-label="View macOS Sonoma Graphic (Midnight)">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_sonoma_graphic_dark.jpg" alt="macOS Sonoma Graphic (Midnight)" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Dark Mode</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Dark</span>
+          <span class="wallpaper-dim">3840×2160</span>
+        </div>
+        <h3 class="card-title">macOS Sonoma Graphic (Midnight)</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×2160 • Cupertino Abstract</span>
+          <a href="assets/wallpapers/regular_sonoma_graphic_dark.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="8" aria-label="View macOS Sonoma Graphic (Daybreak)">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_sonoma_graphic_light.jpg" alt="macOS Sonoma Graphic (Daybreak)" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Light Mode</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Light</span>
+          <span class="wallpaper-dim">3840×2160</span>
+        </div>
+        <h3 class="card-title">macOS Sonoma Graphic (Daybreak)</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×2160 • Vibrant Wave Form</span>
+          <a href="assets/wallpapers/regular_sonoma_graphic_light.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="9" aria-label="View Apple iMac Ocean Blue">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_imac_blue.jpg" alt="Apple iMac Ocean Blue" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Retina</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Retina</span>
+          <span class="wallpaper-dim">3840×3840</span>
+        </div>
+        <h3 class="card-title">Apple iMac Ocean Blue</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×3840 • Minimal Modernist</span>
+          <a href="assets/wallpapers/regular_imac_blue.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="10" aria-label="View Apple iMac Twilight Purple">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_imac_purple.jpg" alt="Apple iMac Twilight Purple" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Retina</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Retina</span>
+          <span class="wallpaper-dim">3840×3840</span>
+        </div>
+        <h3 class="card-title">Apple iMac Twilight Purple</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×3840 • Sunset Gradient</span>
+          <a href="assets/wallpapers/regular_imac_purple.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="11" aria-label="View Apple iMac Tangerine Amber">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_imac_orange.jpg" alt="Apple iMac Tangerine Amber" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Retina</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Retina</span>
+          <span class="wallpaper-dim">3840×3840</span>
+        </div>
+        <h3 class="card-title">Apple iMac Tangerine Amber</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×3840 • Warm Aesthetic</span>
+          <a href="assets/wallpapers/regular_imac_orange.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card regular-card" role="button" tabindex="0" data-index="12" aria-label="View Apple Radial Sky Blue">
+      <div class="media-thumb-wrap desktop-thumb-wrap">
+        <img src="assets/wallpapers/regular_radial_blue.jpg" alt="Apple Radial Sky Blue" loading="lazy" class="card-thumb" />
+        <div class="card-type-pill desktop-pill">
+          <span>4K Retina</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">4K Retina</span>
+          <span class="wallpaper-dim">3840×3840</span>
+        </div>
+        <h3 class="card-title">Apple Radial Sky Blue</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">3840×3840 • Atmospheric Glow</span>
+          <a href="assets/wallpapers/regular_radial_blue.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Phone Wallpapers (9:16 Portrait) -->
+        <section class="portfolio-section" id="phone-wallpapers" data-section-id="phone-wallpapers">
+          <div class="section-header-block">
+            <div class="section-tag-line">Mobile 9:16 Portrait</div>
+            <h2 class="section-title">
+              Phone Wallpapers
+              <span class="section-count">(6)</span>
+            </h2>
+            <p class="section-desc">Vertical wallpapers optimized for iPhone lockscreens, homescreens, and OLED high-contrast displays.</p>
+          </div>
+          <div class="media-grid wallpapers-grid phone-wallpapers-grid">
+    <div class="media-card wallpaper-card phone-card" role="button" tabindex="0" data-index="13" aria-label="View Golden Gate Sunset Mobile">
+      <div class="media-thumb-wrap phone-thumb-wrap">
+        <img src="assets/wallpapers/phone_golden_gate.jpg" alt="Golden Gate Sunset Mobile" loading="lazy" class="card-thumb phone-thumb" />
+        <div class="phone-notch-indicator" aria-hidden="true"></div>
+        <div class="card-type-pill phone-pill">
+          <span>iPhone Lockscreen</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">iPhone Lockscreen</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Golden Gate Sunset Mobile</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • 9:16 Portrait</span>
+          <a href="assets/wallpapers/phone_golden_gate.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card phone-card" role="button" tabindex="0" data-index="14" aria-label="View Sonoma Midnight OLED Mobile">
+      <div class="media-thumb-wrap phone-thumb-wrap">
+        <img src="assets/wallpapers/phone_sonoma_dark.jpg" alt="Sonoma Midnight OLED Mobile" loading="lazy" class="card-thumb phone-thumb" />
+        <div class="phone-notch-indicator" aria-hidden="true"></div>
+        <div class="card-type-pill phone-pill">
+          <span>OLED Deep Black</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">OLED Black</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Sonoma Midnight OLED Mobile</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • 9:16 Portrait</span>
+          <a href="assets/wallpapers/phone_sonoma_dark.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card phone-card" role="button" tabindex="0" data-index="15" aria-label="View Sonoma Daybreak Mobile">
+      <div class="media-thumb-wrap phone-thumb-wrap">
+        <img src="assets/wallpapers/phone_sonoma_light.jpg" alt="Sonoma Daybreak Mobile" loading="lazy" class="card-thumb phone-thumb" />
+        <div class="phone-notch-indicator" aria-hidden="true"></div>
+        <div class="card-type-pill phone-pill">
+          <span>iPhone Homescreen</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">iPhone Homescreen</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Sonoma Daybreak Mobile</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • 9:16 Portrait</span>
+          <a href="assets/wallpapers/phone_sonoma_light.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card phone-card" role="button" tabindex="0" data-index="16" aria-label="View Apple Twilight Purple Mobile">
+      <div class="media-thumb-wrap phone-thumb-wrap">
+        <img src="assets/wallpapers/phone_imac_purple.jpg" alt="Apple Twilight Purple Mobile" loading="lazy" class="card-thumb phone-thumb" />
+        <div class="phone-notch-indicator" aria-hidden="true"></div>
+        <div class="card-type-pill phone-pill">
+          <span>Minimal Lockscreen</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">Minimal Lockscreen</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Apple Twilight Purple Mobile</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • 9:16 Portrait</span>
+          <a href="assets/wallpapers/phone_imac_purple.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card phone-card" role="button" tabindex="0" data-index="17" aria-label="View Apple Ocean Blue Mobile">
+      <div class="media-thumb-wrap phone-thumb-wrap">
+        <img src="assets/wallpapers/phone_imac_blue.jpg" alt="Apple Ocean Blue Mobile" loading="lazy" class="card-thumb phone-thumb" />
+        <div class="phone-notch-indicator" aria-hidden="true"></div>
+        <div class="card-type-pill phone-pill">
+          <span>Minimal Lockscreen</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">Minimal Lockscreen</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Apple Ocean Blue Mobile</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • 9:16 Portrait</span>
+          <a href="assets/wallpapers/phone_imac_blue.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="media-card wallpaper-card phone-card" role="button" tabindex="0" data-index="18" aria-label="View Apple Radial Sky Mobile">
+      <div class="media-thumb-wrap phone-thumb-wrap">
+        <img src="assets/wallpapers/phone_radial_blue.jpg" alt="Apple Radial Sky Mobile" loading="lazy" class="card-thumb phone-thumb" />
+        <div class="phone-notch-indicator" aria-hidden="true"></div>
+        <div class="card-type-pill phone-pill">
+          <span>Clean Sky Lockscreen</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="card-meta-top">
+          <span class="wallpaper-res-badge">Sky Lockscreen</span>
+          <span class="wallpaper-dim">1080×1920</span>
+        </div>
+        <h3 class="card-title">Apple Radial Sky Mobile</h3>
+        <div class="card-meta-bottom">
+          <span class="card-format-tag">1080×1920 • 9:16 Portrait</span>
+          <a href="assets/wallpapers/phone_radial_blue.jpg" download class="card-download-btn" title="Download Wallpaper" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+          </div>
+        </section>
+
+        <!-- Original Art & 3D Portfolio Showcase Banner -->
+        <div class="original-art-banner" id="original-art-showcase">
+          <div class="section-tag-line">Creative Collection</div>
+          <h2 class="section-title">
+            Original Art &amp; 3D Works
+            <span class="section-count">(70)</span>
+          </h2>
+          <p class="section-desc">Hand-drawn illustrations, character sculpts, 2D animations, wood carving crafts, and YouTube releases by Sam Parmar.</p>
+        </div>
 
         <section class="portfolio-section" id="2d-animation" data-section-id="2d-animation">
           <div class="section-header-block">
@@ -190,7 +756,7 @@
           </div>
           <div class="media-grid">
             
-    <div class="media-card" role="button" tabindex="0" data-index="0" aria-label="View bow and arrow final">
+    <div class="media-card" role="button" tabindex="0" data-index="19" aria-label="View bow and arrow final">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/bow and arrow final_thumb.jpg" alt="bow and arrow final" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/bow and arrow final.mp4';" />
         <video src="assets/media/bow and arrow final.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -211,7 +777,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="1" aria-label="View Fire final">
+    <div class="media-card" role="button" tabindex="0" data-index="20" aria-label="View Fire final">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Fire final_thumb.jpg" alt="Fire final" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Fire final.mp4';" />
         <video src="assets/media/Fire final.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -232,7 +798,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="2" aria-label="View fire 2d">
+    <div class="media-card" role="button" tabindex="0" data-index="21" aria-label="View fire 2d">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/fire 2d_thumb.jpg" alt="fire 2d" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/fire 2d.mp4';" />
         <video src="assets/media/fire 2d.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -253,7 +819,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="3" aria-label="View heavy lift final">
+    <div class="media-card" role="button" tabindex="0" data-index="22" aria-label="View heavy lift final">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/heavy lift final_thumb.jpg" alt="heavy lift final" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/heavy lift final.mp4';" />
         <video src="assets/media/heavy lift final.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -274,7 +840,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="4" aria-label="View personaly walk final">
+    <div class="media-card" role="button" tabindex="0" data-index="23" aria-label="View personaly walk final">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Personality walk final _thumb.jpg" alt="personaly walk final" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Personality walk final .mp4';" />
         <video src="assets/media/Personality walk final .mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -309,7 +875,7 @@
           </div>
           <div class="media-grid">
             
-    <div class="media-card" role="button" tabindex="0" data-index="5" aria-label="View 0001-0086">
+    <div class="media-card" role="button" tabindex="0" data-index="24" aria-label="View 0001-0086">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/0001-0086_thumb.jpg" alt="0001-0086" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/0001-0086.mp4';" />
         <video src="assets/media/0001-0086.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -330,7 +896,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="6" aria-label="View Ball and tail first pass0001-0096">
+    <div class="media-card" role="button" tabindex="0" data-index="25" aria-label="View Ball and tail first pass0001-0096">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Ball and tail first pass0001-0096_thumb.jpg" alt="Ball and tail first pass0001-0096" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Ball and tail first pass0001-0096.mp4';" />
         <video src="assets/media/Ball and tail first pass0001-0096.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -351,7 +917,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="7" aria-label="View Dialoge Emily0001-0067">
+    <div class="media-card" role="button" tabindex="0" data-index="26" aria-label="View Dialoge Emily0001-0067">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Dialoge Emily0001-0067_thumb.jpg" alt="Dialoge Emily0001-0067" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Dialoge Emily0001-0067.mp4';" />
         <video src="assets/media/Dialoge Emily0001-0067.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -376,7 +942,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="8" aria-label="View Roar">
+    <div class="media-card" role="button" tabindex="0" data-index="27" aria-label="View Roar">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Roar_thumb.jpg" alt="Roar" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Roar.png';" />
         
@@ -397,7 +963,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="9" aria-label="View scared_shocked front">
+    <div class="media-card" role="button" tabindex="0" data-index="28" aria-label="View scared_shocked front">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/scared_shocked front_thumb.jpg" alt="scared_shocked front" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/scared_shocked front.png';" />
         
@@ -418,7 +984,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="10" aria-label="View Walk Girl0001-0092">
+    <div class="media-card" role="button" tabindex="0" data-index="29" aria-label="View Walk Girl0001-0092">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Walk Girl0001-0092_thumb.jpg" alt="Walk Girl0001-0092" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Walk Girl0001-0092.mp4';" />
         <video src="assets/media/Walk Girl0001-0092.mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -439,7 +1005,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="11" aria-label="View Final video[0001-0240]">
+    <div class="media-card" role="button" tabindex="0" data-index="30" aria-label="View Final video[0001-0240]">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Final video[0001-0240]_thumb.jpg" alt="Final video[0001-0240]" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Final video[0001-0240].mp4';" />
         <video src="assets/media/Final video[0001-0240].mp4" muted loop playsinline preload="none" class="card-hover-video" style="display:none;"></video>
@@ -460,7 +1026,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="12" aria-label="View front rendered">
+    <div class="media-card" role="button" tabindex="0" data-index="31" aria-label="View front rendered">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/front rendered_thumb.jpg" alt="front rendered" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/front rendered.png';" />
         
@@ -481,7 +1047,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="13" aria-label="View final front right rendered light2">
+    <div class="media-card" role="button" tabindex="0" data-index="32" aria-label="View final front right rendered light2">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/final front right rendered light2  _thumb.jpg" alt="final front right rendered light2" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/final front right rendered light2  .png';" />
         
@@ -502,7 +1068,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="14" aria-label="View cheese burger Color final">
+    <div class="media-card" role="button" tabindex="0" data-index="33" aria-label="View cheese burger Color final">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/cheese burger Color final_thumb.jpg" alt="cheese burger Color final" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/cheese burger Color final.png';" />
         
@@ -523,7 +1089,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="15" aria-label="View minion">
+    <div class="media-card" role="button" tabindex="0" data-index="34" aria-label="View minion">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/minion_thumb.jpg" alt="minion" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/minion.png';" />
         
@@ -558,7 +1124,7 @@
           </div>
           <div class="media-grid">
             
-    <div class="media-card" role="button" tabindex="0" data-index="16" aria-label="View PXL_20250718_192651463">
+    <div class="media-card" role="button" tabindex="0" data-index="35" aria-label="View PXL_20250718_192651463">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/PXL_20250718_192651463_thumb.jpg" alt="PXL_20250718_192651463" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/PXL_20250718_192651463.jpg';" />
         
@@ -579,7 +1145,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="17" aria-label="View PXL_20250808_163818549">
+    <div class="media-card" role="button" tabindex="0" data-index="36" aria-label="View PXL_20250808_163818549">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/PXL_20250808_163818549_thumb.jpg" alt="PXL_20250808_163818549" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/PXL_20250808_163818549.jpg';" />
         
@@ -600,7 +1166,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="18" aria-label="View PXL_20250812_050723986.NIGHT.RAW-01.COVER">
+    <div class="media-card" role="button" tabindex="0" data-index="37" aria-label="View PXL_20250812_050723986.NIGHT.RAW-01.COVER">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/PXL_20250812_050723986.NIGHT.RAW-01.COVER_thumb.jpg" alt="PXL_20250812_050723986.NIGHT.RAW-01.COVER" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/PXL_20250812_050723986.NIGHT.RAW-01.COVER.jpg';" />
         
@@ -649,7 +1215,7 @@
                 
               <div class="media-grid">
                 
-    <div class="media-card" role="button" tabindex="0" data-index="19" aria-label="View banana">
+    <div class="media-card" role="button" tabindex="0" data-index="38" aria-label="View banana">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/banana _thumb.jpg" alt="banana" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/banana .jpg';" />
         
@@ -670,7 +1236,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="20" aria-label="View solitude">
+    <div class="media-card" role="button" tabindex="0" data-index="39" aria-label="View solitude">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/solitude_thumb.jpg" alt="solitude" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/solitude.jpg';" />
         
@@ -691,7 +1257,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="21" aria-label="View Honey">
+    <div class="media-card" role="button" tabindex="0" data-index="40" aria-label="View Honey">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Honey_thumb.jpg" alt="Honey" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Honey.jpg';" />
         
@@ -712,7 +1278,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="22" aria-label="View Gummy bear and eye">
+    <div class="media-card" role="button" tabindex="0" data-index="41" aria-label="View Gummy bear and eye">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Gummy bear and eye_thumb.jpg" alt="Gummy bear and eye" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Gummy bear and eye.jpg';" />
         
@@ -733,7 +1299,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="23" aria-label="View August">
+    <div class="media-card" role="button" tabindex="0" data-index="42" aria-label="View August">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/August_thumb.jpg" alt="August" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/August.jpg';" />
         
@@ -754,7 +1320,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="24" aria-label="View IMG20211014125315">
+    <div class="media-card" role="button" tabindex="0" data-index="43" aria-label="View IMG20211014125315">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG20211014125315_thumb.jpg" alt="IMG20211014125315" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG20211014125315.jpg';" />
         
@@ -775,7 +1341,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="25" aria-label="View Wrapped in tradition">
+    <div class="media-card" role="button" tabindex="0" data-index="44" aria-label="View Wrapped in tradition">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Wrapped in tradition_thumb.jpg" alt="Wrapped in tradition" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Wrapped in tradition.jpg';" />
         
@@ -796,7 +1362,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="26" aria-label="View Pupil">
+    <div class="media-card" role="button" tabindex="0" data-index="45" aria-label="View Pupil">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Pupil _thumb.jpg" alt="Pupil" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Pupil .jpg';" />
         
@@ -828,7 +1394,7 @@
               
               <div class="media-grid">
                 
-    <div class="media-card" role="button" tabindex="0" data-index="27" aria-label="View Self Centered">
+    <div class="media-card" role="button" tabindex="0" data-index="46" aria-label="View Self Centered">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Self Centered_thumb.jpg" alt="Self Centered" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Self Centered.jpeg';" />
         
@@ -849,7 +1415,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="28" aria-label="View Girrafe">
+    <div class="media-card" role="button" tabindex="0" data-index="47" aria-label="View Girrafe">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Girrafe_thumb.jpg" alt="Girrafe" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Girrafe.jpg';" />
         
@@ -870,7 +1436,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="29" aria-label="View Eye">
+    <div class="media-card" role="button" tabindex="0" data-index="48" aria-label="View Eye">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Eye_thumb.jpg" alt="Eye" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Eye.jpg';" />
         
@@ -891,7 +1457,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="30" aria-label="View colored pencil">
+    <div class="media-card" role="button" tabindex="0" data-index="49" aria-label="View colored pencil">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/colored pencil_thumb.jpg" alt="colored pencil" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/colored pencil.jpg';" />
         
@@ -912,7 +1478,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="31" aria-label="View Penny wise">
+    <div class="media-card" role="button" tabindex="0" data-index="50" aria-label="View Penny wise">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Penny wise_thumb.jpg" alt="Penny wise" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Penny wise.jpg';" />
         
@@ -933,7 +1499,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="32" aria-label="View Hope">
+    <div class="media-card" role="button" tabindex="0" data-index="51" aria-label="View Hope">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Hope_thumb.jpg" alt="Hope" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Hope.jpg';" />
         
@@ -954,7 +1520,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="33" aria-label="View Save">
+    <div class="media-card" role="button" tabindex="0" data-index="52" aria-label="View Save">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Save_thumb.jpg" alt="Save" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Save.jpg';" />
         
@@ -975,7 +1541,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="34" aria-label="View Screenshot 2026-11-08 at 3.05.30 PM">
+    <div class="media-card" role="button" tabindex="0" data-index="53" aria-label="View Screenshot 2026-11-08 at 3.05.30 PM">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Screenshot 2026-11-08 at 3.05.30 PM_thumb.jpg" alt="Screenshot 2026-11-08 at 3.05.30 PM" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Screenshot 2026-11-08 at 3.05.30 PM.png';" />
         
@@ -1007,7 +1573,7 @@
               
               <div class="media-grid">
                 
-    <div class="media-card" role="button" tabindex="0" data-index="35" aria-label="View Iron man">
+    <div class="media-card" role="button" tabindex="0" data-index="54" aria-label="View Iron man">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Iron man_thumb.jpg" alt="Iron man" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Iron man.jpg';" />
         
@@ -1028,7 +1594,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="36" aria-label="View Dragon Wall art">
+    <div class="media-card" role="button" tabindex="0" data-index="55" aria-label="View Dragon Wall art">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Dragon Wall art_thumb.jpg" alt="Dragon Wall art" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Dragon Wall art.jpg';" />
         
@@ -1049,7 +1615,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="37" aria-label="View Tokyo Ghoul">
+    <div class="media-card" role="button" tabindex="0" data-index="56" aria-label="View Tokyo Ghoul">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Tokyo Ghoul_thumb.jpg" alt="Tokyo Ghoul" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Tokyo Ghoul.jpg';" />
         
@@ -1070,7 +1636,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="38" aria-label="View PXL_20221212_012753429~2">
+    <div class="media-card" role="button" tabindex="0" data-index="57" aria-label="View PXL_20221212_012753429~2">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/PXL_20221212_012753429~2_thumb.jpg" alt="PXL_20221212_012753429~2" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/PXL_20221212_012753429~2.jpg';" />
         
@@ -1091,7 +1657,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="39" aria-label="View IMG20211014130103">
+    <div class="media-card" role="button" tabindex="0" data-index="58" aria-label="View IMG20211014130103">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG20211014130103_thumb.jpg" alt="IMG20211014130103" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG20211014130103.jpg';" />
         
@@ -1112,7 +1678,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="40" aria-label="View IMG20211014130049">
+    <div class="media-card" role="button" tabindex="0" data-index="59" aria-label="View IMG20211014130049">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG20211014130049_thumb.jpg" alt="IMG20211014130049" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG20211014130049.jpg';" />
         
@@ -1133,7 +1699,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="41" aria-label="View PXL_20230730_035911183">
+    <div class="media-card" role="button" tabindex="0" data-index="60" aria-label="View PXL_20230730_035911183">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/PXL_20230730_035911183_thumb.jpg" alt="PXL_20230730_035911183" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/PXL_20230730_035911183.jpg';" />
         
@@ -1165,7 +1731,7 @@
               
               <div class="media-grid">
                 
-    <div class="media-card" role="button" tabindex="0" data-index="42" aria-label="View IMG_0174">
+    <div class="media-card" role="button" tabindex="0" data-index="61" aria-label="View IMG_0174">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG_0174_thumb.jpg" alt="IMG_0174" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG_0174.JPG';" />
         
@@ -1186,7 +1752,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="43" aria-label="View 1691130504949">
+    <div class="media-card" role="button" tabindex="0" data-index="62" aria-label="View 1691130504949">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/1691130504949_thumb.jpg" alt="1691130504949" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/1691130504949.jpg';" />
         
@@ -1207,7 +1773,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="44" aria-label="View Untitled_Artwork (1)">
+    <div class="media-card" role="button" tabindex="0" data-index="63" aria-label="View Untitled_Artwork (1)">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Untitled_Artwork (1)_thumb.jpg" alt="Untitled_Artwork (1)" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Untitled_Artwork (1).jpg';" />
         
@@ -1228,7 +1794,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="45" aria-label="View Project (20230815095349)">
+    <div class="media-card" role="button" tabindex="0" data-index="64" aria-label="View Project (20230815095349)">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Project (20230815095349)_thumb.jpg" alt="Project (20230815095349)" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Project (20230815095349).jpg';" />
         
@@ -1249,7 +1815,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="46" aria-label="View IMG_0183">
+    <div class="media-card" role="button" tabindex="0" data-index="65" aria-label="View IMG_0183">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG_0183_thumb.jpg" alt="IMG_0183" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG_0183.JPG';" />
         
@@ -1270,7 +1836,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="47" aria-label="View IMG_0008">
+    <div class="media-card" role="button" tabindex="0" data-index="66" aria-label="View IMG_0008">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG_0008_thumb.jpg" alt="IMG_0008" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG_0008.jpg';" />
         
@@ -1291,7 +1857,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="48" aria-label="View Untitled_Artwork">
+    <div class="media-card" role="button" tabindex="0" data-index="67" aria-label="View Untitled_Artwork">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/Untitled_Artwork_thumb.jpg" alt="Untitled_Artwork" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/Untitled_Artwork.png';" />
         
@@ -1312,7 +1878,7 @@
       </div>
     </div>
     
-    <div class="media-card" role="button" tabindex="0" data-index="49" aria-label="View IMG_0184">
+    <div class="media-card" role="button" tabindex="0" data-index="68" aria-label="View IMG_0184">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/IMG_0184_thumb.jpg" alt="IMG_0184" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='assets/media/IMG_0184.JPG';" />
         
@@ -1347,7 +1913,7 @@
             </h2>
           </div>
           <div class="media-grid">
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="50" aria-label="Watch Holding the Luck | Drawing Process | Sam Parmar">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="69" aria-label="Watch Holding the Luck | Drawing Process | Sam Parmar">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_S4OvkfncqCo.jpg" alt="Holding the Luck | Drawing Process | Sam Parmar" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/S4OvkfncqCo/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1367,7 +1933,7 @@
         <span class="card-section-label">YouTube • 2:51</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="51" aria-label="Watch Eye tutorial | Drawing | Art">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="70" aria-label="Watch Eye tutorial | Drawing | Art">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_TZvtSmOazdQ.jpg" alt="Eye tutorial | Drawing | Art" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TZvtSmOazdQ/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1387,7 +1953,7 @@
         <span class="card-section-label">YouTube • 5:54</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="52" aria-label="Watch AUGUST">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="71" aria-label="Watch AUGUST">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_PAp_J2vjLpI.jpg" alt="AUGUST" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/PAp_J2vjLpI/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1407,7 +1973,7 @@
         <span class="card-section-label">YouTube • 1:55</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="53" aria-label="Watch GUMMY BEAR AND THE EYE">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="72" aria-label="Watch GUMMY BEAR AND THE EYE">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_28-4VOT8ZKk.jpg" alt="GUMMY BEAR AND THE EYE" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/28-4VOT8ZKk/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1427,7 +1993,7 @@
         <span class="card-section-label">YouTube • 1:29</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="54" aria-label="Watch How I Draw Time Lapse DOMINIUM">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="73" aria-label="Watch How I Draw Time Lapse DOMINIUM">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_ZxlQLFIOcHQ.jpg" alt="How I Draw Time Lapse DOMINIUM" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZxlQLFIOcHQ/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1447,7 +2013,7 @@
         <span class="card-section-label">YouTube • 2:21</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="55" aria-label="Watch MY MOST FAVOURITE DRAWING">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="74" aria-label="Watch MY MOST FAVOURITE DRAWING">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_Fm8u6m1Phs0.jpg" alt="MY MOST FAVOURITE DRAWING" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Fm8u6m1Phs0/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1467,7 +2033,7 @@
         <span class="card-section-label">YouTube • 0:15</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="56" aria-label="Watch SELF CENTERED | SAM PARMAR">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="75" aria-label="Watch SELF CENTERED | SAM PARMAR">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_6RneRNUUBr4.jpg" alt="SELF CENTERED | SAM PARMAR" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/6RneRNUUBr4/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1487,7 +2053,7 @@
         <span class="card-section-label">YouTube • 2:42</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="57" aria-label="Watch WRAPPED IN TRADITION time lapse">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="76" aria-label="Watch WRAPPED IN TRADITION time lapse">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_wbmbCBVOmVY.jpg" alt="WRAPPED IN TRADITION time lapse" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/wbmbCBVOmVY/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1507,7 +2073,7 @@
         <span class="card-section-label">YouTube • 5:35</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="58" aria-label="Watch My Favourite Drawings #shorts">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="77" aria-label="Watch My Favourite Drawings #shorts">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_qgq3nURNcX8.jpg" alt="My Favourite Drawings #shorts" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qgq3nURNcX8/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1527,7 +2093,7 @@
         <span class="card-section-label">YouTube • 0:09</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="59" aria-label="Watch pencil on paper drawing time lapse #shorts">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="78" aria-label="Watch pencil on paper drawing time lapse #shorts">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_fQmai-MQrWk.jpg" alt="pencil on paper drawing time lapse #shorts" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/fQmai-MQrWk/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1547,7 +2113,7 @@
         <span class="card-section-label">YouTube • 0:37</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="60" aria-label="Watch HONEY drawing time-lapse @jonodry">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="79" aria-label="Watch HONEY drawing time-lapse @jonodry">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_Iv3n6et5wqo.jpg" alt="HONEY drawing time-lapse @jonodry" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Iv3n6et5wqo/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1567,7 +2133,7 @@
         <span class="card-section-label">YouTube • 2:55</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="61" aria-label="Watch PUPIL time-lapse video DRAWING">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="80" aria-label="Watch PUPIL time-lapse video DRAWING">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_EPlZ-Iogswo.jpg" alt="PUPIL time-lapse video DRAWING" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/EPlZ-Iogswo/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1587,7 +2153,7 @@
         <span class="card-section-label">YouTube • 4:24</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="62" aria-label="Watch EREN YEAGER SPEED DRAWING">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="81" aria-label="Watch EREN YEAGER SPEED DRAWING">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_AW63mzd03tU.jpg" alt="EREN YEAGER SPEED DRAWING" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/AW63mzd03tU/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1607,7 +2173,7 @@
         <span class="card-section-label">YouTube • 1:34</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="63" aria-label="Watch SOLITUDE @jonodry">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="82" aria-label="Watch SOLITUDE @jonodry">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_-wFT0fRE1aY.jpg" alt="SOLITUDE @jonodry" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-wFT0fRE1aY/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1627,7 +2193,7 @@
         <span class="card-section-label">YouTube • 3:31</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="64" aria-label="Watch Speed drawing of carryminati | VARDAAN |">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="83" aria-label="Watch Speed drawing of carryminati | VARDAAN |">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_ZNHjfr1pdOc.jpg" alt="Speed drawing of carryminati | VARDAAN |" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZNHjfr1pdOc/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1647,7 +2213,7 @@
         <span class="card-section-label">YouTube • 4:30</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="65" aria-label="Watch &#x27;STOPPED &#x27;">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="84" aria-label="Watch &#x27;STOPPED &#x27;">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_dnAEjYPuJFQ.jpg" alt="&#x27;STOPPED &#x27;" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/dnAEjYPuJFQ/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1667,7 +2233,7 @@
         <span class="card-section-label">YouTube • 3:38</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="66" aria-label="Watch Deku Drawing Process #deku #drawing| Procreate| My Hero Academia">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="85" aria-label="Watch Deku Drawing Process #deku #drawing| Procreate| My Hero Academia">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_Cfno7oJwp9g.jpg" alt="Deku Drawing Process #deku #drawing| Procreate| My Hero Academia" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Cfno7oJwp9g/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1687,7 +2253,7 @@
         <span class="card-section-label">YouTube • Short</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="67" aria-label="Watch drawing sounds">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="86" aria-label="Watch drawing sounds">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_hY1dHXa_Gkk.jpg" alt="drawing sounds" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/hY1dHXa_Gkk/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1707,7 +2273,7 @@
         <span class="card-section-label">YouTube • Short</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="68" aria-label="Watch I HAVE NO IDEA HOW THE HELL I MADE THIS">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="87" aria-label="Watch I HAVE NO IDEA HOW THE HELL I MADE THIS">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_YMnSfjq8VYI.jpg" alt="I HAVE NO IDEA HOW THE HELL I MADE THIS" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/YMnSfjq8VYI/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1727,7 +2293,7 @@
         <span class="card-section-label">YouTube • Short</span>
       </div>
     </div>
-    <div class="media-card youtube-card" role="button" tabindex="0" data-index="69" aria-label="Watch Eren Jaeger Drawing #AOT">
+    <div class="media-card youtube-card" role="button" tabindex="0" data-index="88" aria-label="Watch Eren Jaeger Drawing #AOT">
       <div class="media-thumb-wrap">
         <img src="assets/thumbs/yt_zKxho4JXQwg.jpg" alt="Eren Jaeger Drawing #AOT" loading="lazy" class="card-thumb" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/zKxho4JXQwg/hqdefault.jpg';" />
         <div class="card-type-pill youtube-pill">
@@ -1832,6 +2398,12 @@
         <h2 class="modal-item-title" id="modalTitle">Title</h2>
 
         <div id="modalInspiredWarning" class="modal-inspired-warning" style="display:none;"></div>
+        <div class="modal-actions-bar">
+          <a id="modalDownloadBtn" class="modal-download-btn" href="#" download target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span>Download Wallpaper</span>
+          </a>
+        </div>
 
         <div id="modalYtAction" class="modal-yt-action" style="display:none;"></div>
 

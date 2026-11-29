@@ -8,6 +8,234 @@
 
   const ALL_ITEMS = [
   {
+    "title": "Golden Gate Sunset Aerial",
+    "type": "video",
+    "mediaUrl": "assets/wallpapers/live_golden_gate.mp4",
+    "thumbUrl": "assets/wallpapers/regular_golden_gate.jpg",
+    "section": "live-wallpapers",
+    "badge": "4K Dynamic Live",
+    "specs": "4096×2160 • 60fps Dynamic Motion",
+    "downloadUrl": "assets/wallpapers/live_golden_gate.mp4",
+    "res": "4K 60fps",
+    "dim": "4096×2160"
+  },
+  {
+    "title": "macOS Sonoma Graphic (Dark)",
+    "type": "video",
+    "mediaUrl": "assets/wallpapers/live_sonoma_dark.mp4",
+    "thumbUrl": "assets/wallpapers/regular_sonoma_graphic_dark.jpg",
+    "section": "live-wallpapers",
+    "badge": "4K Dynamic Live",
+    "specs": "3840×2160 • OLED Dark Loop",
+    "downloadUrl": "assets/wallpapers/live_sonoma_dark.mp4",
+    "res": "4K Dynamic",
+    "dim": "3840×2160"
+  },
+  {
+    "title": "macOS Sonoma Graphic (Light)",
+    "type": "video",
+    "mediaUrl": "assets/wallpapers/live_sonoma_light.mp4",
+    "thumbUrl": "assets/wallpapers/regular_sonoma_graphic_light.jpg",
+    "section": "live-wallpapers",
+    "badge": "4K Dynamic Live",
+    "specs": "3840×2160 • Daylight Motion",
+    "downloadUrl": "assets/wallpapers/live_sonoma_light.mp4",
+    "res": "4K Dynamic",
+    "dim": "3840×2160"
+  },
+  {
+    "title": "Sonoma Nightfall Mobile Live",
+    "type": "video",
+    "mediaUrl": "assets/wallpapers/phone_sonoma_dark.mp4",
+    "thumbUrl": "assets/wallpapers/phone_sonoma_dark.jpg",
+    "section": "live-wallpapers",
+    "badge": "Vertical Live Loop",
+    "specs": "1080×1920 • Phone Live Lockscreen",
+    "downloadUrl": "assets/wallpapers/phone_sonoma_dark.mp4",
+    "res": "Phone Live",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "Sonoma Sunrise Mobile Live",
+    "type": "video",
+    "mediaUrl": "assets/wallpapers/phone_sonoma_light.mp4",
+    "thumbUrl": "assets/wallpapers/phone_sonoma_light.jpg",
+    "section": "live-wallpapers",
+    "badge": "Vertical Live Loop",
+    "specs": "1080×1920 • Phone Live Lockscreen",
+    "downloadUrl": "assets/wallpapers/phone_sonoma_light.mp4",
+    "res": "Phone Live",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "macOS Sonoma Horizon",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_sonoma_desktop.jpg",
+    "thumbUrl": "assets/wallpapers/regular_sonoma_desktop.jpg",
+    "section": "regular-wallpapers",
+    "badge": "6K Ultra HD",
+    "specs": "3840×3840 • Official Landscape",
+    "downloadUrl": "assets/wallpapers/regular_sonoma_desktop.jpg",
+    "res": "6K Ultra HD",
+    "dim": "3840×3840"
+  },
+  {
+    "title": "Golden Gate Panoramic Sunset",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_golden_gate.jpg",
+    "thumbUrl": "assets/wallpapers/regular_golden_gate.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Cinema",
+    "specs": "3840×2160 • Aerial Pacific Coast",
+    "downloadUrl": "assets/wallpapers/regular_golden_gate.jpg",
+    "res": "4K Cinema",
+    "dim": "3840×2160"
+  },
+  {
+    "title": "macOS Sonoma Graphic (Midnight)",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_sonoma_graphic_dark.jpg",
+    "thumbUrl": "assets/wallpapers/regular_sonoma_graphic_dark.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Dark Mode",
+    "specs": "3840×2160 • Cupertino Abstract",
+    "downloadUrl": "assets/wallpapers/regular_sonoma_graphic_dark.jpg",
+    "res": "4K Dark",
+    "dim": "3840×2160"
+  },
+  {
+    "title": "macOS Sonoma Graphic (Daybreak)",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_sonoma_graphic_light.jpg",
+    "thumbUrl": "assets/wallpapers/regular_sonoma_graphic_light.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Light Mode",
+    "specs": "3840×2160 • Vibrant Wave Form",
+    "downloadUrl": "assets/wallpapers/regular_sonoma_graphic_light.jpg",
+    "res": "4K Light",
+    "dim": "3840×2160"
+  },
+  {
+    "title": "Apple iMac Ocean Blue",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_imac_blue.jpg",
+    "thumbUrl": "assets/wallpapers/regular_imac_blue.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Retina",
+    "specs": "3840×3840 • Minimal Modernist",
+    "downloadUrl": "assets/wallpapers/regular_imac_blue.jpg",
+    "res": "4K Retina",
+    "dim": "3840×3840"
+  },
+  {
+    "title": "Apple iMac Twilight Purple",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_imac_purple.jpg",
+    "thumbUrl": "assets/wallpapers/regular_imac_purple.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Retina",
+    "specs": "3840×3840 • Sunset Gradient",
+    "downloadUrl": "assets/wallpapers/regular_imac_purple.jpg",
+    "res": "4K Retina",
+    "dim": "3840×3840"
+  },
+  {
+    "title": "Apple iMac Tangerine Amber",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_imac_orange.jpg",
+    "thumbUrl": "assets/wallpapers/regular_imac_orange.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Retina",
+    "specs": "3840×3840 • Warm Aesthetic",
+    "downloadUrl": "assets/wallpapers/regular_imac_orange.jpg",
+    "res": "4K Retina",
+    "dim": "3840×3840"
+  },
+  {
+    "title": "Apple Radial Sky Blue",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/regular_radial_blue.jpg",
+    "thumbUrl": "assets/wallpapers/regular_radial_blue.jpg",
+    "section": "regular-wallpapers",
+    "badge": "4K Retina",
+    "specs": "3840×3840 • Atmospheric Glow",
+    "downloadUrl": "assets/wallpapers/regular_radial_blue.jpg",
+    "res": "4K Retina",
+    "dim": "3840×3840"
+  },
+  {
+    "title": "Golden Gate Sunset Mobile",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/phone_golden_gate.jpg",
+    "thumbUrl": "assets/wallpapers/phone_golden_gate.jpg",
+    "section": "phone-wallpapers",
+    "badge": "iPhone Lockscreen",
+    "specs": "1080×1920 • 9:16 Portrait",
+    "downloadUrl": "assets/wallpapers/phone_golden_gate.jpg",
+    "res": "iPhone Lockscreen",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "Sonoma Midnight OLED Mobile",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/phone_sonoma_dark.jpg",
+    "thumbUrl": "assets/wallpapers/phone_sonoma_dark.jpg",
+    "section": "phone-wallpapers",
+    "badge": "OLED Deep Black",
+    "specs": "1080×1920 • 9:16 Portrait",
+    "downloadUrl": "assets/wallpapers/phone_sonoma_dark.jpg",
+    "res": "OLED Black",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "Sonoma Daybreak Mobile",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/phone_sonoma_light.jpg",
+    "thumbUrl": "assets/wallpapers/phone_sonoma_light.jpg",
+    "section": "phone-wallpapers",
+    "badge": "iPhone Homescreen",
+    "specs": "1080×1920 • 9:16 Portrait",
+    "downloadUrl": "assets/wallpapers/phone_sonoma_light.jpg",
+    "res": "iPhone Homescreen",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "Apple Twilight Purple Mobile",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/phone_imac_purple.jpg",
+    "thumbUrl": "assets/wallpapers/phone_imac_purple.jpg",
+    "section": "phone-wallpapers",
+    "badge": "Minimal Lockscreen",
+    "specs": "1080×1920 • 9:16 Portrait",
+    "downloadUrl": "assets/wallpapers/phone_imac_purple.jpg",
+    "res": "Minimal Lockscreen",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "Apple Ocean Blue Mobile",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/phone_imac_blue.jpg",
+    "thumbUrl": "assets/wallpapers/phone_imac_blue.jpg",
+    "section": "phone-wallpapers",
+    "badge": "Minimal Lockscreen",
+    "specs": "1080×1920 • 9:16 Portrait",
+    "downloadUrl": "assets/wallpapers/phone_imac_blue.jpg",
+    "res": "Minimal Lockscreen",
+    "dim": "1080×1920"
+  },
+  {
+    "title": "Apple Radial Sky Mobile",
+    "type": "image",
+    "mediaUrl": "assets/wallpapers/phone_radial_blue.jpg",
+    "thumbUrl": "assets/wallpapers/phone_radial_blue.jpg",
+    "section": "phone-wallpapers",
+    "badge": "Clean Sky Lockscreen",
+    "specs": "1080×1920 • 9:16 Portrait",
+    "downloadUrl": "assets/wallpapers/phone_radial_blue.jpg",
+    "res": "Sky Lockscreen",
+    "dim": "1080×1920"
+  },
+  {
     "title": "bow and arrow final",
     "type": "video",
     "mediaUrl": "assets/media/bow and arrow final.mp4",
@@ -261,10 +489,10 @@
     "is_inspired": false
   },
   {
-    "title": "Screenshot 2026-11-08 at 3.05.30\u202fPM",
+    "title": "Screenshot 2026-11-08 at 3.05.30 PM",
     "type": "image",
-    "mediaUrl": "assets/media/Screenshot 2026-11-08 at 3.05.30\u202fPM.png",
-    "thumbUrl": "assets/thumbs/Screenshot 2026-11-08 at 3.05.30\u202fPM_thumb.jpg",
+    "mediaUrl": "assets/media/Screenshot 2026-11-08 at 3.05.30 PM.png",
+    "thumbUrl": "assets/thumbs/Screenshot 2026-11-08 at 3.05.30 PM_thumb.jpg",
     "section": "pencil-digital",
     "is_inspired": false
   },
@@ -387,9 +615,8 @@
     "thumbUrl": "assets/thumbs/IMG_0184_thumb.jpg",
     "section": "pencil-digital",
     "is_inspired": false
-  }
-,
-{
+  },
+  {
     "title": "Holding the Luck | Drawing Process | Sam Parmar",
     "type": "youtube",
     "videoId": "S4OvkfncqCo",
@@ -807,9 +1034,19 @@
         updateActivePill(btn, true);
 
         // Filter sections with smooth entrance animation
+        const originalBanner = document.getElementById('original-art-showcase');
+        if (originalBanner) {
+          if (targetTab === 'all' || targetTab === 'original-art') {
+            originalBanner.style.display = 'block';
+          } else {
+            originalBanner.style.display = 'none';
+          }
+        }
+
         sections.forEach(sec => {
           const secId = sec.getAttribute('data-section-id');
-          if (targetTab === 'all' || secId === targetTab) {
+          const isOriginalSec = ['2d-animation', '3d', 'wood', 'pencil-digital', 'youtube'].includes(secId);
+          if (targetTab === 'all' || secId === targetTab || (targetTab === 'original-art' && isOriginalSec)) {
             sec.classList.remove('tab-hidden');
             sec.classList.remove('tab-enter');
             // Trigger reflow to restart entrance animation
@@ -823,7 +1060,10 @@
 
         // Smooth scroll to top of content when tab changes
         if (targetTab !== 'all') {
-          const targetSec = document.getElementById(targetTab);
+          let targetSec = document.getElementById(targetTab);
+          if (!targetSec && targetTab === 'original-art') {
+            targetSec = document.getElementById('original-art-showcase') || document.getElementById('2d-animation');
+          }
           if (targetSec) {
             const topBarHeight = (stickyTabNav ? stickyTabNav.offsetHeight : 50) + 75;
             const targetTop = targetSec.getBoundingClientRect().top + window.scrollY - topBarHeight;
@@ -888,7 +1128,16 @@
     const item = ALL_ITEMS[activeModalIndex];
 
     modalTitle.textContent = item.title;
-    modalCategory.textContent = (item.section || '').toUpperCase();
+    modalCategory.textContent = (item.badge || item.section || '').toUpperCase();
+    const modalDownloadBtn = document.getElementById('modalDownloadBtn');
+    if (modalDownloadBtn) {
+      if (item.downloadUrl || item.mediaUrl) {
+        modalDownloadBtn.href = item.downloadUrl || item.mediaUrl;
+        modalDownloadBtn.style.display = 'inline-flex';
+      } else {
+        modalDownloadBtn.style.display = 'none';
+      }
+    }
 
     if (item.is_inspired) {
       modalInspiredNote.style.display = 'block';
