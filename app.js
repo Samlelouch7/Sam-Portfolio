@@ -43,6 +43,13 @@
     "section": "2d-animation"
   },
   {
+    "title": "The Ruin ch 1",
+    "type": "video",
+    "mediaUrl": "assets/media/The Ruin ch 1.mp4",
+    "thumbUrl": "assets/thumbs/The Ruin ch 1_thumb.jpg",
+    "section": "2d-animation"
+  },
+  {
     "title": "0001-0086",
     "type": "video",
     "mediaUrl": "assets/media/0001-0086.mp4",
@@ -261,10 +268,10 @@
     "is_inspired": false
   },
   {
-    "title": "Screenshot 2026-11-08 at 3.05.30\u202fPM",
+    "title": "Screenshot 2026-11-08 at 3.05.30 PM",
     "type": "image",
-    "mediaUrl": "assets/media/Screenshot 2026-11-08 at 3.05.30\u202fPM.png",
-    "thumbUrl": "assets/thumbs/Screenshot 2026-11-08 at 3.05.30\u202fPM_thumb.jpg",
+    "mediaUrl": "assets/media/Screenshot 2026-11-08 at 3.05.30 PM.png",
+    "thumbUrl": "assets/thumbs/Screenshot 2026-11-08 at 3.05.30 PM_thumb.jpg",
     "section": "pencil-digital",
     "is_inspired": false
   },
@@ -387,9 +394,8 @@
     "thumbUrl": "assets/thumbs/IMG_0184_thumb.jpg",
     "section": "pencil-digital",
     "is_inspired": false
-  }
-,
-{
+  },
+  {
     "title": "Holding the Luck | Drawing Process | Sam Parmar",
     "type": "youtube",
     "videoId": "S4OvkfncqCo",
